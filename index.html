@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+        background-image: url('https://cdn.akamai.steamstatic.com/apps/csgo/images/csgo_react/social/cs2.jpg');
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    button {
+        padding: 10px 15px;
+        font-size: 16px;
+        background-color: #5cb85c;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #4cae4c;
+    }
+</style>
+<body>
+    <h1>Muhammad Jamoliddinov</h1>
+    <button>oyinga tayyormisiz</button>
+
+    <script>
+
+        let btn = document.querySelector("button");
+        btn.addEventListener('click',()=>{
+            let user = prompt('oyimga tayyormisiz?')
+            if(user ==='ha'){
+                window.location.href ='https://www.counter-strike.net/cs2'
+            } else if(user === 'okey'){
+                window.location.href ='https://www.counter-strike.net/cs2'
+            } else{
+                alert('qayta urining agar tayyor bolsangiz ha yoki okey dep yozing ')
+            }
+        })
+    </script>
+</body>
+
+
+</html>
